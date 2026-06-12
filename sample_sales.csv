@@ -1,0 +1,13 @@
+date,region,product,rep,units,revenue
+2026-01-05,EMEA,Starter,Aiko,12,1188
+2026-01-09,AMER,Pro,George,5,2495
+2026-01-14,APAC,Starter,Maria,8,792
+2026-01-22,AMER,Enterprise,George,1,7999
+2026-02-03,EMEA,Pro,Aiko,7,3493
+2026-02-11,APAC,Pro,Maria,9,4491
+2026-02-18,AMER,Starter,Dmitri,15,1485
+2026-02-27,EMEA,Enterprise,Aiko,2,15998
+2026-03-04,APAC,Starter,Maria,11,1089
+2026-03-12,AMER,Pro,George,6,2994
+2026-03-19,EMEA,Pro,Dmitri,4,1996
+2026-03-28,APAC,Enterprise,Maria,1,7999
