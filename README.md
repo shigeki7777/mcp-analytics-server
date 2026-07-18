@@ -1,3 +1,5 @@
+> **ARCHIVED** — this repository is a historical case-study project and is no longer actively maintained. SaSame's current work is the [SaSame MCP Factory](https://srl-sasame.com) (see [sasame-mcp-observatory](https://github.com/shigeki7777/sasame-mcp-observatory)).
+
 # Business Analytics MCP Server — case study
 
 **Problem.** A founder keeps sales data in a CSV/spreadsheet and wants to "just ask" questions instead of writing formulas.
