@@ -1,4 +1,4 @@
-> **ARCHIVED** — this repository is a historical case-study project and is no longer actively maintained. SaSame's current work is the [SaSame MCP Factory](https://srl-sasame.com) (see [sasame-mcp-observatory](https://github.com/shigeki7777/sasame-mcp-observatory)).
+> **Historical demonstration — not actively maintained.** This is a technical example, not a current product, paid customer engagement, or evidence of commercial results. SaSame is a global AI-native automation consulting company that helps businesses improve how they operate, grow and make decisions using their own AI and existing systems. Official website: [sasame.online](https://sasame.online/).
 
 # Business Analytics MCP Server — case study
 
